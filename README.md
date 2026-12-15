@@ -1,51 +1,52 @@
-<div align="center">
+\<!-- Animated Header -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=220&section=header&text=Sakthiya%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Development&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=123B6D&height=200&section=header&text=Sakthiya%20D&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=123B6D\&height=200\&section=header\&text=Sakthiya%20D\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" />
+\</p>
 
-<br/>
+\<!-- Social Links -->
 
-<p>
-<a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-<a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:dsakthiya2\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-<h2>AI & Data Science Student | Developer | UI Design Enthusiast</h2>
+\<h3 align="center">AI & Data Science Student | Developer | UI Design Enthusiast\</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Developing+Modern+Web+Applications;Turning+Ideas+Into+Technology;Learning+%7C+Building+%7C+Improving" alt="Typing SVG"/>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=123B6D&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=123B6D\&center=true\&vCenter=true\&width=600\&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day)" />
+\</p>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE+VIEWS&color=123B6D&style=flat-square" alt="Profile Views"/>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE%20VIEWS&color=123B6D&style=flat](https://komarev.com/ghpvc/?username=sakthiyad2\&label=PROFILE%20VIEWS\&color=123B6D\&style=flat)" />
+\</p>
 
 ---
 
 ## About Me
 
-Hello! I'm **Sakthiya D**, a B.Tech Artificial Intelligence and Data Science student passionate about technology, programming, and building practical solutions.
+Hello! I'm **Sakthiya D**, an undergraduate student pursuing **B.Tech in Artificial Intelligence and Data Science**.
 
-I enjoy exploring Artificial Intelligence, Machine Learning, Web Development, Data Science, and User Interface Design.
+I'm passionate about technology, programming, artificial intelligence, and creative design. I enjoy building practical projects and exploring how technology can solve real-world problems.
 
-- Pursuing B.Tech in Artificial Intelligence and Data Science.
-- Developing web applications using React.js and JavaScript.
-- Building Machine Learning projects using Python.
-- Practicing Java and Data Structures & Algorithms.
-- Exploring data analysis and visualization.
-- Interested in UI design and user-friendly applications.
-- Improving my technical skills through hands-on projects.
+- Currently pursuing B.Tech in Artificial Intelligence and Data Science.
+- Interested in Artificial Intelligence and Machine Learning.
+- Building projects using Python, Java, and React.
+- Exploring web development and UI design.
+- Improving my problem-solving and programming skills.
+- Always interested in learning new technologies.
 
-> Learn continuously. Build consistently. Improve every day.
+**My goal:** To become a skilled AI and Data Science professional by building meaningful projects and continuously improving my technical knowledge.
 
 ---
 
@@ -53,285 +54,165 @@ I enjoy exploring Artificial Intelligence, Machine Learning, Web Development, Da
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Programming Languages"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" />
+\</p>
 
-### Frameworks & Libraries
+### Frameworks & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express" alt="Frameworks and Libraries"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,nodejs,express](https://skillicons.dev/icons?i=react,vite,nodejs,express)" />
+\</p>
 
 ### Database & Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="Development Tools"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" />
+\</p>
 
 ### Data Science & Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+\</p>
 
-### Areas of Interest
+---
+
+## Areas of Interest
 
 - Artificial Intelligence
 - Machine Learning
+- Data Science
 - Natural Language Processing
-- Data Analysis
-- Exploratory Data Analysis
-- Data Visualization
-- Data Structures and Algorithms
-- Responsive Web Development
-- User Interface Design
+- Web Development
+- UI/UX Design
+- Problem Solving
 
 ---
 
 ## Featured Projects
 
-<table>
-<tr>
+### 1. Customer Churn Prediction
 
-<td width="50%" valign="top">
+A machine learning project that predicts whether a customer is likely to leave a service using customer data.
 
-<h3>01. Customer Churn Prediction</h3>
+**Technologies:** Python, Pandas, Scikit-learn, Logistic Regression, Streamlit.
 
-<img src="https://img.shields.io/badge/Machine_Learning-123B6D?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+- Built a customer churn classification model.
+- Performed data preprocessing and exploratory data analysis.
+- Developed an interactive Streamlit application.
+- Model accuracy: 73.81%.
 
-A Machine Learning application that predicts customer churn using historical customer data.
+\<p>
+&#x20; \<a href="[https://github.com/sakthiyad2/Customer-Churn-Prediction](https://github.com/sakthiyad2/Customer-Churn-Prediction)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://customer-churn-prediction-sakthiya.streamlit.app/](https://customer-churn-prediction-sakthiya.streamlit.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live-Demo-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-**Key Features**
-- Customer churn prediction.
-- Data preprocessing and cleaning.
-- Logistic Regression model.
-- Model performance evaluation.
-- Interactive Streamlit dashboard.
+### 2. SpamGuard – Spam Email Classifier
 
-**Model Accuracy: 73.81%**
+A machine learning application that identifies whether an email or message is spam or not spam.
 
-<br/>
+**Technologies:** Python, NLP, TF-IDF, Scikit-learn, Streamlit.
 
-<a href="https://github.com/sakthiyad2/Customer-Churn-Prediction">
-<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+- Implemented text preprocessing.
+- Used TF-IDF for feature extraction.
+- Built and evaluated machine learning models.
+- Developed an interactive Streamlit interface.
+- Model accuracy: 99.81%.
 
-<br/><br/>
+\<p>
+&#x20; \<a href="[https://github.com/sakthiyad2/Spam-Email-Classifier](https://github.com/sakthiyad2/Spam-Email-Classifier)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://spam-email-classifier-sakthiyad2.streamlit.app/](https://spam-email-classifier-sakthiyad2.streamlit.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live-Demo-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-<a href="https://customer-churn-prediction-sakthiya.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</a>
+### 3. e-Maap – Smart Measurement Solution
 
-</td>
+A project developed as part of the Smart India Hackathon project initiative.
 
-<td width="50%" valign="top">
+**Technologies:** React, Vite, JavaScript, HTML, CSS.
 
-<h3>02. SpamGuard - Spam Email Classifier</h3>
+- Contributed as the Team Leader.
+- Collaborated with a team to develop the project.
+- Focused on building a user-friendly web interface.
 
-<img src="https://img.shields.io/badge/NLP-123B6D?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+\<p>
+&#x20; \<a href="[https://github.com/sakthiyad2/SIH26036](https://github.com/sakthiyad2/SIH26036)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://sakthiyad2.github.io/SIH26036/](https://sakthiyad2.github.io/SIH26036/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-228B22?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live-Demo-228B22?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-A Machine Learning-based email classification system that identifies spam and legitimate messages using Natural Language Processing.
+### 4. MindMirror
 
-**Key Features**
-- Email text preprocessing.
-- TF-IDF vectorization.
-- Machine Learning classification.
-- Spam detection.
-- Model performance evaluation.
+A web development project focused on creating an interactive and user-friendly web experience.
 
-**Model Accuracy: 99.81%**
+**Technologies:** HTML, CSS, JavaScript.
 
-<br/>
-
-<a href="https://github.com/sakthiyad2/Spam-Email-Classifier">
-<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://spam-email-classifier-sakthiyad2.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h3>03. e-Maap</h3>
-
-<img src="https://img.shields.io/badge/Smart_India_Hackathon-FF9933?style=flat-square"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-
-An online verification system for weighing and measuring instruments, designed to support digital verification and certificate management.
-
-**Key Features**
-- Digital verification system.
-- Online certificate management.
-- User-friendly interface.
-- Web-based application.
-
-**Technologies:** React.js, Vite
-
-**Role:** Team Leader
-
-<br/>
-
-<a href="https://github.com/sakthiyad2/SIH26036">
-<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://sakthiyad2.github.io/SIH26036/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>04. MindMirror</h3>
-
-<img src="https://img.shields.io/badge/Web_Development-123B6D?style=flat-square"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-A web application focused on personality exploration, mood tracking, digital journaling, and personal insights.
-
-**Key Features**
-- Personality exploration.
-- Mood tracking.
-- Interactive tests.
-- Digital journaling.
-- Personalized insights.
-
-**Technologies:** HTML, CSS, JavaScript
-
-<br/>
-
-<a href="https://github.com/sakthiyad2/MindMirror-website">
-<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-</table>
+\<p>
+&#x20; \<a href="[https://github.com/sakthiyad2/MindMirror-website](https://github.com/sakthiyad2/MindMirror-website)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20Repository-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## Other Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| To-Do Application | Task and activity management | React, JavaScript |
-| Personal Portfolio | Personal developer website | HTML, CSS, JavaScript |
-| Paws and Wings | Web development project | Web Technologies |
-| SCET Website | Website development project | Web Technologies |
-
-<div align="center">
-
-<a href="https://github.com/sakthiyad2?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+| Project            | Technologies          |
+| ------------------ | --------------------- |
+| Personal Portfolio | HTML, CSS, JavaScript |
+| To-Do Application  | React, JavaScript     |
+| Paws and Wings     | Web Development       |
+| SCET Website       | Web Development       |
 
 ---
 
 ## GitHub Statistics
 
-<div align="center">
+\<p align="center">
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sakthiyad2&show_icons=true&theme=default&title_color=123B6D&icon_color=123B6D&text_color=333333&border_color=123B6D&hide_border=false](https://github-readme-stats.vercel.app/api?username=sakthiyad2\&show_icons=true\&theme=default\&title_color=123B6D\&icon_color=123B6D\&text_color=333333\&border_color=123B6D\&hide_border=false)" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2&layout=compact&theme=default&title_color=123B6D&text_color=333333&border_color=123B6D](https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2\&layout=compact\&theme=default\&title_color=123B6D\&text_color=333333\&border_color=123B6D)" />
+\</p>
 
-<a href="https://github.com/sakthiyad2">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sakthiyad2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=FFFFFF&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-
-<a href="https://github.com/sakthiyad2">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=FFFFFF" alt="Most Used Languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sakthiyad2&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Contribution Streak"/>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=sakthiyad2&theme=default&ring=123B6D&fire=123B6D&currStreakLabel=123B6D&border=123B6D](https://streak-stats.demolab.com?user=sakthiyad2\&theme=default\&ring=123B6D\&fire=123B6D\&currStreakLabel=123B6D\&border=123B6D)" />
+\</p>
 
 ---
 
 ## Currently Learning
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### Artificial Intelligence & Data Science
-
+- Advanced Python Programming
 - Machine Learning
-- Natural Language Processing
-- Data Analysis
-- Data Visualization
-- AI-powered applications
-
-</td>
-
-<td width="50%" valign="top">
-
-### Software Development
-
-- Java and Data Structures
-- Problem-solving techniques
-- React.js development
-- Database Management Systems
-- Responsive UI development
-
-</td>
-
-</tr>
-</table>
+- Deep Learning
+- Data Structures and Algorithms
+- React Development
+- Agentic AI
 
 ---
 
 ## Connect With Me
 
-<div align="center">
+\<p align="center">   \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />   \</a>   \<a href="mailto\:dsakthiya2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-<p>
-<a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+\<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b>   \<br>   Let's connect, collaborate, and build something meaningful. \</p>
 
-<br/>
+\<!-- Animated Footer -->
 
-<h3>Learning. Building. Improving.</h3>
-
-<i>Every project is another opportunity to learn something new.</i>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=120&section=footer" width="100%" alt="Footer"/>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=123B6D&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=123B6D\&height=120\&section=footer)" width="100%" />
+\</p>
