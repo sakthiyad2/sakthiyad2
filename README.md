@@ -3,33 +3,30 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=220&section=header&text=Sakthiya%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Development&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<br>
+<br/>
 
 <h2>AI & Data Science Student | Developer | UI Design Enthusiast</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Developing+Modern+Web+Applications;Turning+Ideas+Into+Technology;Learning+%7C+Building+%7C+Improving" alt="Typing SVG"/>
 
-<br><br>
+<br/><br/>
 
 <a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-
 <a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE+VIEWS&color=123B6D&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE+VIEWS&color=123B6D&style=flat-square"/>
 
 </div>
 
@@ -76,11 +73,11 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 ### Data Science & Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
 ### Areas of Interest
@@ -107,6 +104,7 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 
 <img src="https://img.shields.io/badge/Machine_Learning-123B6D?style=flat-square"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
 A Machine Learning application that predicts customer churn using historical customer data.
 
@@ -118,10 +116,18 @@ A Machine Learning application that predicts customer churn using historical cus
 - Model performance evaluation.
 - Interactive Streamlit dashboard.
 
-**Model Accuracy: 73.81%**
+**Model Accuracy:** 73.81%
+
+<br/>
 
 <a href="https://github.com/sakthiyad2/Customer-Churn-Prediction">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="https://customer-churn-prediction-sakthiya.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </a>
 
 </td>
@@ -132,6 +138,7 @@ A Machine Learning application that predicts customer churn using historical cus
 
 <img src="https://img.shields.io/badge/NLP-123B6D?style=flat-square"/>
 <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
 A Machine Learning-based email classification system that identifies spam and legitimate messages using Natural Language Processing.
 
@@ -143,10 +150,18 @@ A Machine Learning-based email classification system that identifies spam and le
 - Spam detection.
 - Model performance evaluation.
 
-**Model Accuracy: 99.81%**
+**Model Accuracy:** 99.81%
+
+<br/>
 
 <a href="https://github.com/sakthiyad2/Spam-Email-Classifier">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="https://spam-email-classifier-sakthiyad2.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </a>
 
 </td>
@@ -173,12 +188,16 @@ An online verification system for weighing and measuring instruments, designed t
 
 **Role:** Team Leader
 
+<br/>
+
 <a href="https://github.com/sakthiyad2/SIH26036">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<br/><br/>
+
 <a href="https://sakthiyad2.github.io/SIH26036/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </td>
@@ -222,7 +241,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 <div align="center">
 
 <a href="https://github.com/sakthiyad2?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -241,7 +260,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=FFFFFF" alt="Most Used Languages"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=sakthiyad2&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Contribution Streak"/>
 
@@ -255,7 +274,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 <tr>
 <td width="50%" valign="top">
 
-<h3>Artificial Intelligence & Data Science</h3>
+### Artificial Intelligence & Data Science
 
 - Machine Learning
 - Natural Language Processing
@@ -267,7 +286,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 
 <td width="50%" valign="top">
 
-<h3>Software Development</h3>
+### Software Development
 
 - Java and Data Structures
 - Problem-solving techniques
@@ -287,31 +306,31 @@ A personal wellness platform concept focused on personality exploration, mood tr
 
 I'm always interested in learning new technologies, developing meaningful projects, and connecting with fellow developers.
 
-<br>
+<br/>
 
 <a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 <h3>Learning. Building. Improving.</h3>
 
 <i>Every project is another opportunity to learn something new.</i>
 
-<br><br>
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=120&section=footer" width="100%" alt="Footer"/>
 
