@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=220&section=header&text=Sakthiya%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Development&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
@@ -19,12 +18,16 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<a href="https://leetcode.com/u/dsakthiya2/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 
 <a href="mailto:dsakthiya2@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br><br>
@@ -124,6 +127,10 @@ A Machine Learning application that predicts customer churn using historical cus
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 
+<a href="https://customer-churn-prediction-sakthiya.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0A66C2?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
+</a>
+
 </td>
 
 <td width="50%" valign="top">
@@ -147,6 +154,10 @@ A Machine Learning-based email classification system that identifies spam and le
 
 <a href="https://github.com/sakthiyad2/Spam-Email-Classifier">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
+
+<a href="https://spam-email-classifier-sakthiyad2.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0A66C2?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
 </a>
 
 </td>
@@ -203,6 +214,10 @@ A personal wellness platform concept focused on personality exploration, mood tr
 **Technologies:** HTML, CSS, JavaScript
 
 **Status:** Planned Project
+
+<a href="https://github.com/sakthiyad2/MindMirror-website">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
 
 </td>
 </tr>
@@ -297,12 +312,16 @@ I'm always interested in learning new technologies, developing meaningful projec
 <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<a href="https://leetcode.com/u/dsakthiya2/">
+<img src="https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 
 <a href="mailto:dsakthiya2@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br><br>
