@@ -1,9 +1,23 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B6D,100:071A33&height=220&section=header&text=Sakthiya%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Data%20Science%20%7C%20Development&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <br/>
+
+<p>
+<a href="https://www.linkedin.com/in/sakthiya-d/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/sakthiyad2">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="mailto:dsakthiya2@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+</p>
 
 <h2>AI & Data Science Student | Developer | UI Design Enthusiast</h2>
 
@@ -11,25 +25,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE+VIEWS&color=123B6D&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=sakthiyad2&label=PROFILE+VIEWS&color=123B6D&style=flat-square" alt="Profile Views"/>
 
 </div>
 
@@ -39,7 +35,7 @@
 
 Hello! I'm **Sakthiya D**, a B.Tech Artificial Intelligence and Data Science student passionate about technology, programming, and building practical solutions.
 
-I enjoy exploring the intersection of Artificial Intelligence, Machine Learning, Web Development, Data Science, and User Interface Design.
+I enjoy exploring Artificial Intelligence, Machine Learning, Web Development, Data Science, and User Interface Design.
 
 - Pursuing B.Tech in Artificial Intelligence and Data Science.
 - Developing web applications using React.js and JavaScript.
@@ -47,7 +43,7 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 - Practicing Java and Data Structures & Algorithms.
 - Exploring data analysis and visualization.
 - Interested in UI design and user-friendly applications.
-- Continuously improving my technical skills through hands-on projects.
+- Improving my technical skills through hands-on projects.
 
 > Learn continuously. Build consistently. Improve every day.
 
@@ -113,7 +109,6 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 A Machine Learning application that predicts customer churn using historical customer data.
 
 **Key Features**
-
 - Customer churn prediction.
 - Data preprocessing and cleaning.
 - Logistic Regression model.
@@ -147,7 +142,6 @@ A Machine Learning application that predicts customer churn using historical cus
 A Machine Learning-based email classification system that identifies spam and legitimate messages using Natural Language Processing.
 
 **Key Features**
-
 - Email text preprocessing.
 - TF-IDF vectorization.
 - Machine Learning classification.
@@ -184,7 +178,6 @@ A Machine Learning-based email classification system that identifies spam and le
 An online verification system for weighing and measuring instruments, designed to support digital verification and certificate management.
 
 **Key Features**
-
 - Digital verification system.
 - Online certificate management.
 - User-friendly interface.
@@ -212,19 +205,17 @@ An online verification system for weighing and measuring instruments, designed t
 
 <h3>04. MindMirror</h3>
 
-<img src="https://img.shields.io/badge/AI_Powered_Application-123B6D?style=flat-square"/>
-<img src="https://img.shields.io/badge/Web_Development-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web_Development-123B6D?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
-An AI-powered web application that helps users analyze their personality, track moods, and reflect on their thoughts through interactive tests and journaling.
+A web application focused on personality exploration, mood tracking, digital journaling, and personal insights.
 
 **Key Features**
-
-- Personality analysis.
+- Personality exploration.
 - Mood tracking.
 - Interactive tests.
 - Digital journaling.
-- Data visualization.
-- AI-generated insights.
+- Personalized insights.
 
 **Technologies:** HTML, CSS, JavaScript
 
@@ -247,7 +238,7 @@ An AI-powered web application that helps users analyze their personality, track 
 |---|---|---|
 | To-Do Application | Task and activity management | React, JavaScript |
 | Personal Portfolio | Personal developer website | HTML, CSS, JavaScript |
-| Paws and Wings | Pet adoption website | Web Technologies |
+| Paws and Wings | Web development project | Web Technologies |
 | SCET Website | Website development project | Web Technologies |
 
 <div align="center">
@@ -318,27 +309,22 @@ An AI-powered web application that helps users analyze their personality, track 
 
 <div align="center">
 
-I'm always interested in learning new technologies, developing meaningful projects, and connecting with fellow developers.
+<p>
+<a href="https://www.linkedin.com/in/sakthiya-d/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/sakthiyad2">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="mailto:dsakthiya2@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
 
 <br/>
-
-<a href="https://github.com/sakthiyad2">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sakthiya-d/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
 
 <h3>Learning. Building. Improving.</h3>
 
