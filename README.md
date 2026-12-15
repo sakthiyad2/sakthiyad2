@@ -1,30 +1,24 @@
-\<!-- Animated Header -->
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=123B6D&height=200&section=header&text=Sakthiya%20D&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=123B6D\&height=200\&section=header\&text=Sakthiya%20D\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" />
-\</p>
-
-\<!-- Social Links -->
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:dsakthiya2\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
 
 \<h3 align="center">AI & Data Science Student | Developer | UI Design Enthusiast\</h3>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=123B6D&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=123B6D\&center=true\&vCenter=true\&width=600\&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day)" />
+&#x20; \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:dsakthiya2\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=123B6D&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=123B6D\&center=true\&vCenter=true\&width=600\&lines=Artificial+Intelligence+%26+Data+Science;Building+Projects+with+Python+%26+React;Exploring+Machine+Learning;Learning+Something+New+Every+Day)" />
 \</p>
 
 \<p align="center">
@@ -46,7 +40,7 @@ I'm passionate about technology, programming, artificial intelligence, and creat
 - Improving my problem-solving and programming skills.
 - Always interested in learning new technologies.
 
-**My goal:** To become a skilled AI and Data Science professional by building meaningful projects and continuously improving my technical knowledge.
+**My Goal:** To become a skilled AI and Data Science professional by building meaningful projects and continuously improving my technical knowledge.
 
 ---
 
@@ -105,7 +99,7 @@ A machine learning project that predicts whether a customer is likely to leave a
 - Built a customer churn classification model.
 - Performed data preprocessing and exploratory data analysis.
 - Developed an interactive Streamlit application.
-- Model accuracy: 73.81%.
+- Model accuracy: **73.81%**.
 
 \<p>
 &#x20; \<a href="[https://github.com/sakthiyad2/Customer-Churn-Prediction](https://github.com/sakthiyad2/Customer-Churn-Prediction)">
@@ -126,7 +120,7 @@ A machine learning application that identifies whether an email or message is sp
 - Used TF-IDF for feature extraction.
 - Built and evaluated machine learning models.
 - Developed an interactive Streamlit interface.
-- Model accuracy: 99.81%.
+- Model accuracy: **99.81%**.
 
 \<p>
 &#x20; \<a href="[https://github.com/sakthiyad2/Spam-Email-Classifier](https://github.com/sakthiyad2/Spam-Email-Classifier)">
@@ -184,8 +178,8 @@ A web development project focused on creating an interactive and user-friendly w
 ## GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sakthiyad2&show_icons=true&theme=default&title_color=123B6D&icon_color=123B6D&text_color=333333&border_color=123B6D&hide_border=false](https://github-readme-stats.vercel.app/api?username=sakthiyad2\&show_icons=true\&theme=default\&title_color=123B6D\&icon_color=123B6D\&text_color=333333\&border_color=123B6D\&hide_border=false)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2&layout=compact&theme=default&title_color=123B6D&text_color=333333&border_color=123B6D](https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2\&layout=compact\&theme=default\&title_color=123B6D\&text_color=333333\&border_color=123B6D)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=sakthiyad2&show_icons=true&theme=default&title_color=123B6D&icon_color=123B6D&text_color=333333&border_color=123B6D](https://github-readme-stats.vercel.app/api?username=sakthiyad2\&show_icons=true\&theme=default\&title_color=123B6D\&icon_color=123B6D\&text_color=333333\&border_color=123B6D)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2&layout=compact&theme=default&title_color=123B6D&text_color=333333&border_color=123B6D](https://github-readme-stats.vercel.app/api/top-langs/?username=sakthiyad2\&layout=compact\&theme=default\&title_color=123B6D\&text_color=333333\&border_color=123B6D)" />
 \</p>
 
 \<p align="center">
@@ -207,12 +201,7 @@ A web development project focused on creating an interactive and user-friendly w
 
 ## Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />   \</a>   \<a href="mailto\:dsakthiya2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/sakthiya-d/](https://www.linkedin.com/in/sakthiya-d/)">     \<img src="[https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-123B6D?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sakthiyad2](https://github.com/sakthiyad2)">     \<img src="[https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/dsakthiya2/](https://leetcode.com/u/dsakthiya2/)">     \<img src="[https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-123B6D?style=for-the-badge\&logo=leetcode\&logoColor=white)" />   \</a>   \<a href="mailto\:dsakthiya2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-123B6D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-123B6D?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 \<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b>   \<br>   Let's connect, collaborate, and build something meaningful. \</p>
 
-\<!-- Animated Footer -->
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=123B6D&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=123B6D\&height=120\&section=footer)" width="100%" />
-\</p>
