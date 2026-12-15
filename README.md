@@ -14,12 +14,15 @@
 <a href="https://github.com/sakthiyad2">
 <img src="https://img.shields.io/badge/GitHub-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/sakthiya-d/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-123B6D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
+
 <a href="mailto:dsakthiya2@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -73,11 +76,11 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 ### Data Science & Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
 ### Areas of Interest
@@ -98,6 +101,7 @@ I enjoy exploring the intersection of Artificial Intelligence, Machine Learning,
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <h3>01. Customer Churn Prediction</h3>
@@ -116,12 +120,12 @@ A Machine Learning application that predicts customer churn using historical cus
 - Model performance evaluation.
 - Interactive Streamlit dashboard.
 
-**Model Accuracy:** 73.81%
+**Model Accuracy: 73.81%**
 
 <br/>
 
 <a href="https://github.com/sakthiyad2/Customer-Churn-Prediction">
-<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -150,12 +154,12 @@ A Machine Learning-based email classification system that identifies spam and le
 - Spam detection.
 - Model performance evaluation.
 
-**Model Accuracy:** 99.81%
+**Model Accuracy: 99.81%**
 
 <br/>
 
 <a href="https://github.com/sakthiyad2/Spam-Email-Classifier">
-<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -165,9 +169,11 @@ A Machine Learning-based email classification system that identifies spam and le
 </a>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <h3>03. e-Maap</h3>
@@ -191,7 +197,7 @@ An online verification system for weighing and measuring instruments, designed t
 <br/>
 
 <a href="https://github.com/sakthiyad2/SIH26036">
-<img src="https://img.shields.io/badge/GitHub_Repository-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -206,24 +212,30 @@ An online verification system for weighing and measuring instruments, designed t
 
 <h3>04. MindMirror</h3>
 
-<img src="https://img.shields.io/badge/Web_Development-123B6D?style=flat-square"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/AI_Powered_Application-123B6D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web_Development-0A66C2?style=flat-square"/>
 
-A personal wellness platform concept focused on personality exploration, mood tracking, digital journaling, and personalized insights.
+An AI-powered web application that helps users analyze their personality, track moods, and reflect on their thoughts through interactive tests and journaling.
 
-**Planned Features**
+**Key Features**
 
-- Personality exploration.
+- Personality analysis.
 - Mood tracking.
+- Interactive tests.
 - Digital journaling.
-- Personalized insights.
-- User-friendly dashboard.
+- Data visualization.
+- AI-generated insights.
 
 **Technologies:** HTML, CSS, JavaScript
 
-**Status:** Planned Project
+<br/>
+
+<a href="https://github.com/sakthiyad2/MindMirror-website">
+<img src="https://img.shields.io/badge/GITHUB_REPOSITORY-123B6D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+
 </tr>
 </table>
 
@@ -235,7 +247,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 |---|---|---|
 | To-Do Application | Task and activity management | React, JavaScript |
 | Personal Portfolio | Personal developer website | HTML, CSS, JavaScript |
-| Paws and Wings | Web development project | Web Technologies |
+| Paws and Wings | Pet adoption website | Web Technologies |
 | SCET Website | Website development project | Web Technologies |
 
 <div align="center">
@@ -272,6 +284,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 ### Artificial Intelligence & Data Science
@@ -295,6 +308,7 @@ A personal wellness platform concept focused on personality exploration, mood tr
 - Responsive UI development
 
 </td>
+
 </tr>
 </table>
 
