@@ -342,8 +342,8 @@ I'm always interested in learning new technologies, building meaningful projects
 <img src="https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
-<a href="mailto:dsakthiya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-123B6D?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:dsakthiya2@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/EMAIL-dsakthiya2%40gmail.com-123B6D?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email"/>
 </a>
 
 <a href="https://sakthiyad2.github.io/sakthiya-portfolio/">
